@@ -20,7 +20,9 @@ def dang_ky(ma_lop, ma_sv):
 
 
 def xem_lop():
-    pass
+    for l in lop:
+        so_da_dk = len(l["ds_sv"])
+        print(f"{l['ma']} - {l['ten']} | Đã đăng ký: {so_da_dk}/{l['si_so']}")
 
 
 def chuyen_lop(ma_sv, lop_cu, lop_moi):
